@@ -1,3 +1,4 @@
 title: Awesome FrankenPHP Extensions
 description: A curated list of PHP extensions written in Go for FrankenPHP.
+theme: jekyll-theme-tactile
 markdown: kramdown
