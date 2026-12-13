@@ -7,7 +7,7 @@ Thanks for helping improve this list. Before opening a pull request, check that 
 - is actively maintained, or clearly useful as a reference implementation;
 - is not already listed.
 
-Add entries in alphabetical order using this format:
+Organize entries into categories ordered alphabetically. Within each category, list projects in alphabetical order. Use this format for each entry:
 
 ```markdown
 - [Project name](https://github.com/owner/project) — short, factual description.
