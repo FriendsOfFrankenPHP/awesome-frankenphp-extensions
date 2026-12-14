@@ -1,0 +1,22 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+blockquote.warning {
+  margin: 1.5em 0;
+  padding: 0.75em 1em;
+  border-left: 4px solid #d97706;
+  border-radius: 4px;
+  background: #fef3c7;
+  color: #4a3200;
+  font-style: normal;
+}
+
+blockquote.warning p {
+  margin: 0;
+}
+
+blockquote.warning strong {
+  color: #92400e;
+}

@@ -9,6 +9,9 @@ A curated list of PHP extensions written in Go for [FrankenPHP](https://frankenp
 
 FrankenPHP lets you write PHP extensions in Go and integrate them into a custom FrankenPHP build. This site collects projects that use that approach.
 
+> **Warning:** Extensions are listed as is. They have not been tested before being added to this list: review each project, its maturity, and its license before using it, especially in production.
+{: .warning}
+
 ## AI and scripting
 
 - [frankenphp-llm](https://github.com/martinsuchenak/frankenphp-llm) : runs local LLM inference from PHP with the `scriptling-llm-lib` engine and GGUF models.
